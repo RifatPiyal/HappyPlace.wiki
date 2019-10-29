@@ -1,7 +1,7 @@
 Meeting Minutes 1
 
-Date/Location: 29-10-19, Library Building
-Attendees: Rifat Hasan(RH), Rehnuma Sharmin(RS), Abdullah Al kaioum(AK)
+Date/Location: 29-10-19, Library Building. 
+Attendees: Rifat Hasan(RH), Rehnuma Sharmin(RS), Abdullah Al kaioum(AK).
 Start Time: 6:00 PM
 End Time: 7:15 PM
 
