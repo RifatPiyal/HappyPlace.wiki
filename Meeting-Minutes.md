@@ -28,11 +28,11 @@ Actions
 * Action 5- We’ll need two team members to check coding standards. We should come up with at-least 2 coding standards.
 * Action 6- We need one team member to check documentation tool. He should come up with 1/2 tools for documentation of source code.
 
-|Action----------Allocated team member(s)-----------------deadline |
-|Action-1---------------AK-------------------------------29/10/2019|
-|Action-2---------------RS-------------------------------29/10/2019|
-|Action-3---------------RH-------------------------------29/10/2019|
-|Action-4---------------RS-------------------------------29/10/2019|
-|Action-5---------------RS,RH----------------------------04/11/2019|
-|Action-6---------------AK-------------------------------04/11/2019|
+|Action----------Allocated team member(s)-----------------deadline |<br/>
+|Action-1---------------AK-------------------------------29/10/2019|<br/>
+|Action-2---------------RS-------------------------------29/10/2019|<br/>
+|Action-3---------------RH-------------------------------29/10/2019|<br/>
+|Action-4---------------RS-------------------------------29/10/2019|<br/>
+|Action-5---------------RS,RH----------------------------04/11/2019|<br/>
+|Action-6---------------AK-------------------------------04/11/2019|<br/>
 
