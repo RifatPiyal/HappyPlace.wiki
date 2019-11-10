@@ -19,7 +19,7 @@ Actions
 
 
 
-|Action--------Allocated team member(s)------------deadline|
+|Action--------Allocated team member(s)------------deadline||
 |Action-1----------AK, RS-------------------------15/11/2019|
 |Action-2----------AK,RH--------------------------15/11/2019|
 |Action-3----------RH,RS,AK-----------------------15/11/2019|
