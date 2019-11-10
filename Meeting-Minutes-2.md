@@ -1,7 +1,7 @@
 
-Date/Location: 11-11-19, Slack
-Attendees: Rifat Hasan(RH), Rehnuma Sharmin(RS), Abdullah Al kaioum(AK)
-Start Time: 11:00 PM
+Date/Location: 11-11-19, Slack                                                                                           
+Attendees: Rifat Hasan(RH), Rehnuma Sharmin(RS), Abdullah Al kaioum(AK)                                                        
+Start Time: 11:00 PM                                                                                          
 End Time: 11:24 PM
 
 Decisions
