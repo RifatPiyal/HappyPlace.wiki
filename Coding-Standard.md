@@ -1,6 +1,6 @@
                                            ### Coding Standard For PEP-8 
-*Naming Styles*
-When programming in Python, indentation is something that you will definitely use. However, you should be careful with it, as it can lead to syntax errors. The recommendation is therefore to use 4 spaces for indentation. For example, this statement uses 4 spaces of indentation:
+# Naming Styles
+when programming in Python, indentation is something that you will definitely use. However, you should be careful with it, as it can lead to syntax errors. The recommendation is therefore to use 4 spaces for indentation. For example, this statement uses 4 spaces of indentation:
 if True:
     print("If works")
 And also this for loop with print statement is indented with 4 spaces:
@@ -45,8 +45,8 @@ def multiply_by_two(x):
     return x * 2
 The same philosophy applies to all other data types and objects in Python. Always try to use the most concise but descriptive names possible.
 
-Code Layout
-Blank Lines
+# Code Layout
+# Blank Lines
 Surround top-level functions and classes with two blank lines. Top-level functions and classes should be fairly self-contained and handle separate functionality. It makes sense to put extra vertical space around them, so that it’s clear they are separate:
 class MyFirstClass:
     pass
@@ -76,7 +76,7 @@ total = (first_variable +
          second_variable -
          third_variable)
 
-Indentation
+# Indentation
 Consider the following example:
 x = 3
 if x > 5:
@@ -121,7 +121,7 @@ Where to Put the Closing Brace
 You are free to choose which option you use. But, as always, consistency is key, so try to stick to one of the above methods.
 
 # Comments
-Block Comments
+# Block Comments
 PEP 8 provides the following rules for writing block comments:
 •	Indent block comments to the same level as the code they describe.
 •	Start each line with a # followed by a single space.
@@ -139,7 +139,7 @@ def quadratic(a, b, c, x):
     x_1 = (- b+(b**2-4*a*c)**(1/2)) / (2*a)
     x_2 = (- b-(b**2-4*a*c)**(1/2)) / (2*a)
     return x_1, x_2
-Inline Comments
+# Inline Comments
 •	Use inline comments sparingly.
 •	Write inline comments on the same line as the statement they refer to.
 •	Separate inline comments by two or more spaces from the statement.
