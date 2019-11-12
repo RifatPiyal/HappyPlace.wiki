@@ -1,15 +1,15 @@
-Documentation Tool Sphinx
+# Documentation Tool Sphinx
 It was originally created for the Python documentation, and it has excellent facilities for the documentation of software projects in a range of languages. Of course, this site is also created from reStructuredText sources using Sphinx! The following features should be highlighted:
-•	Output formats: HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, manual pages, plain text
-•	Extensive cross-references: semantic markup and automatic links for functions, classes, citations, glossary terms and similar pieces of information
-•	Hierarchical structure: easy definition of a document tree, with automatic links to siblings, parents and children
-•	Automatic indices: general index as well as a language-specific module indices
-•	Code handling: automatic highlighting using the Pygments highlighter
-•	Extensions: automatic testing of code snippets, inclusion of docstrings from Python modules (API docs) etc. 
-•	Contributed extensions: more than 50 extensions contributed by users in a second repository; most of them installable from PyPI
+### •	Output formats: HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, manual pages, plain text
+### •	Extensive cross-references: semantic markup and automatic links for functions, classes, citations, glossary terms and similar pieces of information
+### •	Hierarchical structure: easy definition of a document tree, with automatic links to siblings, parents and children
+### •	Automatic indices: general index as well as a language-specific module indices
+### •	Code handling: automatic highlighting using the Pygments highlighter
+### •	Extensions: automatic testing of code snippets, inclusion of docstrings from Python modules (API docs) etc. 
+### •	Contributed extensions: more than 50 extensions contributed by users in a second repository; most of them installable from PyPI
 
 
-Getting Started
+## Getting Started
 Once Sphinx is installed, we can proceed with setting up our first Sphinx project. To ease the process of getting started, Sphinx provides a tool, sphinx-quickstart, which will generate a documentation source directory and populate it with some defaults. We’re going to use the sphinx-quickstart tool here, though its use is by no means necessary.
 Setting up the documentation sources
 The root directory of a Sphinx collection of reStructuredText document sources is called the source directory. This directory also contains the Sphinx configuration file conf.py, where we can configure all aspects of how Sphinx reads our sources and builds our documentation. 1
@@ -22,10 +22,10 @@ Let’s assume we’ve run sphinx-quickstart. It created a source directory with
 
 
 The toctree directive initially is empty, and looks like so:
-.. toctree::
+### .. toctree::
    :maxdepth: 2
 We add documents listing them in the content of the directive:
-.. toctree::
+### .. toctree::
    :maxdepth: 2
 
    usage/installation
@@ -33,26 +33,26 @@ We add documents listing them in the content of the directive:
    ...
 This is exactly how the toctree for this documentation looks. The documents to include are given as document names, which in short means that we leave off the file name extension and use forward slashes (/) as directory separators.
 We can now create the files we listed in the toctree and add content, and their section titles will be inserted (up to the maxdepth level) at the place where the toctree directive is placed. Also, Sphinx now knows about the order and hierarchy of our documents. (They may contain toctree directives themselves, which means we can create deeply nested hierarchies if necessary.)
-Adding content
+## Adding content
 In Sphinx source files, we can use most features of standard reStructuredText. There are also several features added by Sphinx. For example, we can add cross-file references in a portable way (which works for all output types) using the ref role.
 For an example, if we are viewing the HTML version, we can look at the source for this document – use the “Show Source” link in the sidebar.
 Todo
 Update the below link when we add new guides on these.
-Running the build
-Now that we have added some files and content, let’s make a first build of the docs. A build is started with the sphinx-build program:
+## Running the build
+Now that we have added some files and content, let’s make a first build of the docs. A build is started with the sphinx-## build program:
 $ sphinx-build -b html sourcedir builddir
 where sourcedir is the source directory, and builddir is the directory in which we want to place the built documentation. The -b option selects a builder; in this example Sphinx will build HTML files.
 However, sphinx-quickstart script creates a Makefile and a make.bat which make life even easier for us. These can be executed by running make with the name of the builder. For example.
 $ make html
 This will build HTML docs in the build directory we chose. Execute make without an argument to see which targets are available.
-How do I generate PDF documents?
+How to generate PDF documents?
 make latexpdf runs the LaTeX builder and readily invokes the pdfTeX toolchain for us.
 Todo
 Move this whole section into a guide on rST or directives
-Documenting objects
+## Documenting objects
 One of Sphinx’s main objectives is easy documentation of objects (in a very general sense) in any domain. A domain is a collection of object types that belong together, complete with markup to create and reference descriptions of these objects.
 The most prominent domain is the Python domain. For example, to document Python’s built-in function enumerate(), we would add this to one of our source files.
-.. py:function:: enumerate(sequence[, start=0])
+### .. py:function:: enumerate(sequence[, start=0])
 
    Return an iterator that yields tuples of an index and an item of the
    *sequence*. (And so on.)
