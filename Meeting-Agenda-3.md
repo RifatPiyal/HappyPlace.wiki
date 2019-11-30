@@ -1,6 +1,9 @@
 Meeting Agenda 3
-Date/Location:  30-November-2019 at 2:00 PM in study hall
-Information Updates/Reminders
+
+Date/Location: 30-November-2019 at 2:00 PM in study hall
+
+ Information Updates/Reminders
+
 =============================
 •In the next 3-4 weeks, we are going to complete our project.
 
@@ -10,7 +13,8 @@ Information Updates/Reminders
 
 •Start uploading on Git
 
-Decisions Needed
+ Decisions Needed
+
 ================
 •Decision about API for billing option
 
@@ -20,7 +24,8 @@ Decisions Needed
 
 •Need to select a Unit Testing system
 
-General Items
+ General Items
+
 =============
 •Need to create the a Chatbox 
 
