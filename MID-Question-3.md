@@ -28,11 +28,11 @@ def is_prime(n): # Assumes that n is a positive natural number
     return True
 
 
-3. #Find the maximum number in an array
+3. #Find the maximum number in an array                                               
 
-def largest(arr, n): # in arr[] of size n
-    # Initialize maximum element
-    max = arr[0]
+def largest(arr, n): # in arr[] of size n                                                       
+    # Initialize maximum element                                                                
+    max = arr[0]                                          
 
     #  compare every element with current max                                                                                                                                                    
     for i in range(1, n): #  Loop through the array                                                                                                        
