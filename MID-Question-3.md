@@ -35,7 +35,7 @@ def largest(arr, n): # in arr[] of size n
     max = arr[0]                                          
 
     #  compare every element with current max                                                                                                                                                    
-    for i in range(1, n): #  Loop through the array                                                                                                        
-        if arr[i] > max:  #  Compare elements of array with max                                                                                          
+    for i in range(1, n): #  Loop through the array                                                              
+        if arr[i] > max:  #  Compare elements of array with max                                       
             max = arr[i]
     return max
