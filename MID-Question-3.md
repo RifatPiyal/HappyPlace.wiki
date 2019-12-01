@@ -30,8 +30,10 @@ def is_prime(n): # Assumes that n is a positive natural number
 
 3. #Find the maximum number in an array                                               
 
-def largest(arr, n): # in arr[] of size n                                                       
-    # Initialize maximum element                                                                
+ def largest(arr, n): # in arr[] of size n  
+                                                     
+    # Initialize maximum element   
+                                                             
     max = arr[0]                                          
 
     #  compare every element with current max                                                                                                                                                    
