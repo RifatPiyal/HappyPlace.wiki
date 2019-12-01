@@ -1,8 +1,8 @@
-1. # Create an object of Math class with constructor method
+1. # Create an object of Math class with constructor method                                          
 
-class Math: #  creating a class
-    def __init__(self):  # object of a class is instantiated with __init__ method 
-        print("This is the constructor method.")  # printing output 
+class Math: #  creating a class                                                            
+    def __init__(self):  # object of a class is instantiated with __init__ method                                
+        print("This is the constructor method.")  # printing output                                                  
 
 2.# To check whether a given integer is prime or not 
 
