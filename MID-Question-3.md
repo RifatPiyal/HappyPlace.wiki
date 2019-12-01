@@ -27,26 +27,6 @@ def is_prime(n): # Assumes that n is a positive natural number
     # then n is a prime number
     return True
 
-for x in xrange(1, 11):
-    print '%d: %s' % (x, is_prime(x))
-
-# Output:
-# 1: False
-# 2: True
-# 3: True
-# 4: False
-# 5: True
-# 6: False
-# 7: True
-# 8: False
-# 9: False
-# 10: False
-
-print '%d: %s' % (1000000000, is_prime(1000000000))
-# Output: 1000000000: False
-
-print '%d: %s' % (1000000007, is_prime(1000000007))
-# Output: 1000000007: True
 
 3. #Find the maximum number in an array
 
