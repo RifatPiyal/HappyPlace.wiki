@@ -1,17 +1,17 @@
 1. # Create an object of Math class with constructor method
 
 class Math: #  creating a class
-    def __init__(self):  # object of a class is instantiated with __init__ method
-        print("This is the constructor method.")  # printing output
+    def __init__(self):  # object of a class is instantiated with __init__ method 
+        print("This is the constructor method.")  # printing output 
 
-2.# To check whether a given integer is prime or not
+2.# To check whether a given integer is prime or not 
 
-def is_prime(n): # Assumes that n is a positive natural number
+def is_prime(n): # Assumes that n is a positive natural number 
 
 
-    # We know 1 is not a prime number
-    if n == 1:
-        return False
+    # We know 1 is not a prime number 
+    if n == 1: 
+        return False 
 
     i = 2
     # This will loop from 2 to int(sqrt(x))
